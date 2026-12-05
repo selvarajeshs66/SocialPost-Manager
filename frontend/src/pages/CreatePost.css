@@ -1,0 +1,210 @@
+
+.create-post-page {
+  min-height: 100vh;
+  display: flex;
+  background: #f7f7fb;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.create-sidebar {
+  width: 250px;
+  background: #19172f;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.create-sidebar h2 {
+  font-size: 23px;
+  margin: 5px 12px 40px;
+}
+
+.create-menu-heading {
+  color: #85819f;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  margin: 0 12px 15px;
+}
+
+.create-nav-item {
+  display: block;
+  padding: 13px;
+  margin-bottom: 8px;
+  color: #aaa7c1;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.create-nav-item:hover,
+.create-nav-item.active {
+  background: #342b61;
+  color: white;
+}
+
+.create-main {
+  flex: 1;
+  min-width: 0;
+  padding: 35px 40px;
+}
+
+.create-header {
+  margin-bottom: 30px;
+}
+
+.create-header h1 {
+  color: #211e38;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.create-header p {
+  color: #858398;
+  font-size: 14px;
+}
+
+.post-form {
+  max-width: 850px;
+}
+
+.form-section {
+  background: white;
+  border: 1px solid #eeedf4;
+  border-radius: 13px;
+  padding: 28px;
+  margin-bottom: 22px;
+}
+
+.form-section h2 {
+  color: #24213b;
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.form-description {
+  color: #858398;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.form-section > label:not(.image-upload-area) {
+  display: block;
+  color: #343149;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 20px 0 9px;
+}
+
+.form-section input:not([type="file"]),
+.form-section textarea,
+.form-section select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e5e3ee;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+  background: #fcfbff;
+}
+
+.form-section input:focus,
+.form-section textarea:focus,
+.form-section select:focus {
+  border-color: #7555d9;
+  box-shadow: 0 0 0 3px rgba(117,85,217,0.1);
+}
+
+.form-section textarea {
+  resize: vertical;
+}
+
+.image-upload-area {
+  min-height: 160px;
+  border: 2px dashed #d7cdef;
+  border-radius: 10px;
+  background: #faf9ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: #6545c5;
+}
+
+.image-upload-area:hover {
+  background: #f3efff;
+  border-color: #7555d9;
+}
+
+.upload-icon {
+  font-size: 30px;
+}
+
+.image-upload-area span:last-child {
+  color: #9995aa;
+  font-size: 12px;
+}
+
+.image-preview {
+  margin-top: 20px;
+}
+
+.image-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.image-preview button {
+  margin-top: 12px;
+  padding: 9px 14px;
+  background: #fff0f0;
+  color: #d34848;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.save-post-button {
+  padding: 14px 28px;
+  background: linear-gradient(100deg, #6545c5, #8865e8);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-post-button:hover {
+  background: #5032a8;
+}
+
+@media (max-width: 650px) {
+  .create-post-page {
+    flex-direction: column;
+  }
+
+  .create-sidebar {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .create-sidebar h2 {
+    margin: 5px 10px 15px;
+  }
+
+  .create-main {
+    padding: 22px 15px;
+  }
+
+  .form-section {
+    padding: 20px;
+  }
+}

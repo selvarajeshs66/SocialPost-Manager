@@ -1,0 +1,217 @@
+
+.myposts-page {
+  min-height: 100vh;
+  display: flex;
+  background: #f7f7fb;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.myposts-sidebar {
+  width: 250px;
+  background: #19172f;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.myposts-sidebar h2 {
+  font-size: 23px;
+  margin: 5px 12px 40px;
+}
+
+.myposts-menu-heading {
+  color: #85819f;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  margin: 0 12px 15px;
+}
+
+.myposts-nav-item {
+  display: block;
+  padding: 13px;
+  margin-bottom: 8px;
+  color: #aaa7c1;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.myposts-nav-item:hover,
+.myposts-nav-item.active {
+  background: #342b61;
+  color: white;
+}
+
+.myposts-nav-item.logout {
+  margin-top: auto;
+}
+
+.myposts-main {
+  flex: 1;
+  min-width: 0;
+  padding: 35px 40px;
+}
+
+.myposts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.myposts-header h1 {
+  color: #211e38;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.myposts-header p {
+  color: #858398;
+  font-size: 14px;
+}
+
+.myposts-create-button,
+.myposts-empty a {
+  background: #6545c5;
+  color: white;
+  padding: 12px 17px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.myposts-content {
+  background: white;
+  padding: 25px;
+  border: 1px solid #eeedf4;
+  border-radius: 13px;
+}
+
+.myposts-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.myposts-filters input,
+.myposts-filters select {
+  padding: 13px;
+  border: 1px solid #e5e3ee;
+  border-radius: 8px;
+  outline: none;
+  background: #fcfbff;
+  font-size: 14px;
+}
+
+.myposts-filters input {
+  flex: 1;
+}
+
+.myposts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.mypost-card {
+  border: 1px solid #eeedf4;
+  border-radius: 11px;
+  padding: 20px;
+}
+
+.mypost-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.status-published {
+  color: #269b60;
+  background: #e1f7eb;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+.status-draft {
+  color: #d28a2d;
+  background: #fff0df;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+.mypost-card h3 {
+  color: #24213b;
+  font-size: 17px;
+}
+
+.mypost-card p {
+  color: #858398;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.mypost-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.mypost-actions button {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #eee8ff;
+  color: #6545c5;
+}
+
+.mypost-actions button:last-child {
+  background: #fff0f0;
+  color: #d34848;
+}
+
+.myposts-empty {
+  text-align: center;
+  padding: 50px 15px;
+  color: #858398;
+}
+
+.myposts-error {
+  color: #d34848;
+}
+
+@media (max-width: 650px) {
+  .myposts-page {
+    flex-direction: column;
+  }
+
+  .myposts-sidebar {
+    width: 100%;
+  }
+
+  .myposts-main {
+    padding: 20px 15px;
+  }
+
+  .myposts-filters {
+    flex-direction: column;
+  }
+}
+.mypost-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.edit-button {
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}

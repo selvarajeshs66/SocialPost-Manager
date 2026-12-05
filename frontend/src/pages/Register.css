@@ -1,0 +1,135 @@
+/* Reuse the same premium design as Login */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Shared layout */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.register-left {
+  width: 52%;
+  min-height: 100vh;
+  padding: 45px 8%;
+  background: linear-gradient(145deg, #15132e, #29205a, #5035a8);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.register-right {
+  width: 48%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background: white;
+}
+
+.register-form-container {
+  width: 100%;
+  max-width: 410px;
+}
+
+.register-form-container h2 {
+  color: #1e1b35;
+  font-size: 30px;
+  margin: 15px 0 8px;
+}
+
+.register-subtitle {
+  color: #858398;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.register-input-group {
+  margin-bottom: 20px;
+}
+
+.register-input-group label {
+  display: block;
+  color: #343149;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.register-input-group input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e5e3ee;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: #fcfbff;
+}
+
+.register-input-group input:focus {
+  border-color: #7555d9;
+  box-shadow: 0 0 0 3px rgba(117,85,217,0.1);
+}
+
+.register-password {
+  position: relative;
+}
+
+.register-password input {
+  padding-right: 65px;
+}
+
+.register-password button {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #6545c5;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.register-button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #6545c5, #8865e8);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-button:hover {
+  transform: translateY(-2px);
+}
+
+.register-login-link {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 13px;
+  color: #858398;
+}
+
+.register-login-link a {
+  color: #6545c5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 650px) {
+  .register-left {
+    display: none;
+  }
+
+  .register-right {
+    width: 100%;
+    padding: 25px;
+  }
+}

@@ -1,0 +1,29 @@
+# React dependencies and build files
+**/node_modules/
+**/dist/
+
+# Spring Boot build files
+**/target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+**/application-local.properties
+**/application-secret.properties
+
+# Uploaded user images
+**/uploads/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
