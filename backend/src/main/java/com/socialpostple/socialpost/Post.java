@@ -10,6 +10,7 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.FetchType;
+import jakarta.persistence.Column;
 
 @Entity
 public class Post {
@@ -22,6 +23,7 @@ public class Post {
     private String caption;
     private String platform;
     private String status;
+    @Column(length = 1000)
     private String image;
 
     @JsonIgnore

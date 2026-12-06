@@ -160,11 +160,15 @@ const response = await fetch(`${API_URL}/${id}`, {
               <article className="mypost-card" key={post.id}>
                 
         {post.image && (
-          <img
-            className="mypost-image"
-            src={`${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`}
-            alt={post.title}
-          />
+         <img
+  className="mypost-image"
+  src={
+    post.image.startsWith('http')
+      ? post.image
+      : `${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`
+  }
+  alt={post.title}
+/>
         )}
 
 

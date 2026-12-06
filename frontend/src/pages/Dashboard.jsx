@@ -222,9 +222,13 @@ const linkedinPosts = posts.filter(
       <div className="recent-post-card" key={post.id}>
         {post.image && (
           <img
-            src={`${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`}
-            alt={post.title}
-          />
+  src={
+    post.image.startsWith('http')
+      ? post.image
+      : `${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`
+  }
+  alt={post.title}
+/>
         )}
 
        <h3>{post.title}</h3>

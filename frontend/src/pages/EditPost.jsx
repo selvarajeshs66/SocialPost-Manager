@@ -145,14 +145,16 @@ return (
         <label>Post Image</label>
 
 {(preview || post.image) && (
-  <img
-    src={
-      preview ||
-     `${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`
-    }
-    alt="Post preview"
-    className="edit-image-preview"
-  />
+ <img
+  src={
+    preview ||
+    (post.image.startsWith('http')
+      ? post.image
+      : `${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`)
+  }
+  alt="Post preview"
+  className="edit-image-preview"
+/>
 )}
 
 <input
