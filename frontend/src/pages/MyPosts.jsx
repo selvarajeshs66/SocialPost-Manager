@@ -2,8 +2,9 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import './MyPosts.css'
+import API_BASE_URL from '../api'
 
-const API_URL = 'http://localhost:8080/api/posts'
+const API_URL = `${API_BASE_URL}/api/posts`
 
 function MyPosts() {
   const [posts, setPosts] = useState([])
@@ -161,7 +162,7 @@ const response = await fetch(`${API_URL}/${id}`, {
         {post.image && (
           <img
             className="mypost-image"
-            src={`http://localhost:8080/uploads/${encodeURIComponent(post.image)}`}
+            src={`${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`}
             alt={post.title}
           />
         )}

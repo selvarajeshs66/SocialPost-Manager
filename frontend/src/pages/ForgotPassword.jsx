@@ -2,6 +2,7 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 import './Login.css'
+import API_BASE_URL from '../api'
 
 function ForgotPassword() {
 
@@ -17,7 +18,7 @@ function ForgotPassword() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/forgot-password',
+        `${API_BASE_URL}/api/auth/forgot-password`,
         {
           method: 'POST',
           headers: {

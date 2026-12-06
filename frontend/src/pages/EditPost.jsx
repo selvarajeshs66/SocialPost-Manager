@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import './EditPost.css'
+import API_BASE_URL from '../api'
 
 function EditPost() {
 
@@ -18,7 +19,7 @@ function EditPost() {
        const token = localStorage.getItem('token')
 
 const response = await fetch(
-  `http://localhost:8080/api/posts/${id}`,
+  `${API_BASE_URL}/api/posts/${id}`,
   {
     method: 'GET',
     headers: {
@@ -62,7 +63,7 @@ if (!token) {
       formData.append('image', newImage)
 
       const imageResponse = await fetch(
-  'http://localhost:8080/api/upload',
+ `${API_BASE_URL}/api/upload`,
   {
     method: 'POST',
     headers: {
@@ -86,7 +87,7 @@ if (!token) {
     }
 
     const response = await fetch(
-  `http://localhost:8080/api/posts/${id}`,
+ `${API_BASE_URL}/api/posts/${id}`,
   {
     method: 'PUT',
     headers: {
@@ -147,7 +148,7 @@ return (
   <img
     src={
       preview ||
-      `http://localhost:8080/uploads/${encodeURIComponent(post.image)}`
+     `${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`
     }
     alt="Post preview"
     className="edit-image-preview"

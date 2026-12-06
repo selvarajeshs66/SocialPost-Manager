@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import './Dashboard.css'
 import PostStatusChart from '../components/PostStatusChart'
+import API_BASE_URL from '../api'
 
 function Dashboard() {
     const [posts, setPosts] = useState([])
@@ -12,7 +13,7 @@ function Dashboard() {
      const token = localStorage.getItem('token')
 
 const response = await fetch(
-  'http://localhost:8080/api/posts',
+  `${API_BASE_URL}/api/posts`,
   {
     method: 'GET',
     headers: {
@@ -221,7 +222,7 @@ const linkedinPosts = posts.filter(
       <div className="recent-post-card" key={post.id}>
         {post.image && (
           <img
-            src={`http://localhost:8080/uploads/${encodeURIComponent(post.image)}`}
+            src={`${API_BASE_URL}/uploads/${encodeURIComponent(post.image)}`}
             alt={post.title}
           />
         )}

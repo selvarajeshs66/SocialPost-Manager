@@ -2,6 +2,7 @@
 import React, { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Register.css'
+import API_BASE_URL from '../api'
 
 function Register() {
   const [showPassword, setShowPassword] = useState(false)
@@ -16,7 +17,7 @@ function Register() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/register',
+  `${API_BASE_URL}/api/auth/register`,
         {
           method: 'POST',
           headers: {

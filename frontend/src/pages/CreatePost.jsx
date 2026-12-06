@@ -2,6 +2,7 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 import './CreatePost.css'
+import API_BASE_URL from '../api'
 
 function CreatePost() {
 
@@ -40,7 +41,7 @@ if (!token) {
       formData.append('image', image)
 
      const imageResponse = await fetch(
-  'http://localhost:8080/api/upload',
+  `${API_BASE_URL}/api/upload`,
   {
     method: 'POST',
     headers: {
@@ -60,7 +61,7 @@ if (!token) {
     // Save post details
     // Save post details
 const response = await fetch(
-  'http://localhost:8080/api/posts',
+ `${API_BASE_URL}/api/posts`,
   {
     method: 'POST',
     headers: {
