@@ -51,7 +51,7 @@ async function handleUpdate(e) {
   const token = localStorage.getItem('token')
 
 if (!token) {
-  alert('Please login first')
+  toast.error('Please login first')
   return
 }
 
@@ -106,11 +106,11 @@ if (!token) {
     setPost(updatedPost)
     setNewImage(null)
 
-    alert('Post updated successfully!')
+    toast.success('Post updated successfully!')
 
   } catch (error) {
     console.error(error)
-    alert(error.message)
+    toast.error(error.message)
   }
 }
 if (!post) {
