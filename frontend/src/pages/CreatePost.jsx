@@ -29,7 +29,7 @@ async function handleSubmit(e) {
   const token = localStorage.getItem('token')
 
 if (!token) {
-  alert('Please login first')
+  toast.error('Please login first')
   return
 }
 
@@ -83,7 +83,7 @@ const response = await fetch(
       throw new Error('Failed to save post')
     }
 
-    alert('Post saved successfully!')
+   toast.success('Post saved successfully!')
 
     setTitle('')
     setCaption('')
@@ -94,7 +94,7 @@ const response = await fetch(
 
   } catch (error) {
     console.error(error)
-    alert(error.message)
+   toast.error(error.message)
   }
 }
 
