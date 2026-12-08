@@ -1169,10 +1169,17 @@ import ForgotPassword from './pages/ForgotPassword'
 import ResetPassword from './pages/ResetPassword'
 
 import ProtectedRoute from './ProtectedRoute'
+import { Toaster } from 'sonner'
 
 function App() {
   return (
     <BrowserRouter>
+     <Toaster
+        position="top-right"
+        richColors
+        closeButton
+        duration={3000}
+      />
       <Routes>
         <Route path="/reset-password" element={<ResetPassword />} />
         

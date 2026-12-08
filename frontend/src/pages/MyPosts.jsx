@@ -3,6 +3,7 @@ import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import './MyPosts.css'
 import API_BASE_URL from '../api'
+import { toast } from 'sonner'
 
 const API_URL = `${API_BASE_URL}/api/posts`
 
@@ -70,7 +71,7 @@ const response = await fetch(`${API_URL}/${id}`, {
       loadPosts()
 
     } catch (error) {
-      alert(error.message)
+      toast.error(error.message)
     }
   }
 

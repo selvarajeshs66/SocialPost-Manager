@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import './Login.css'
 import { useNavigate } from 'react-router-dom'
 import API_BASE_URL from '../api'
+import { toast } from 'sonner'
 
 function Login() {
   const [showPassword, setShowPassword] = useState(false)
@@ -28,7 +29,7 @@ const handleLogin = async (e) => {
     })
 
     if (!response.ok) {
-      alert('Invalid email or password')
+     toast.error('Invalid email or password')
       return
     }
 
@@ -36,13 +37,13 @@ const handleLogin = async (e) => {
 
     localStorage.setItem('token', token)
 
-    alert('Login successful!')
+    toast.success('Login successful!')
 
     navigate('/dashboard')
 
   } catch (error) {
     console.error('Login error:', error)
-    alert('Unable to connect to the server')
+    toast.error('Unable to connect to the server')
   }
 }
 

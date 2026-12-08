@@ -3,6 +3,7 @@ import React, { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Register.css'
 import API_BASE_URL from '../api'
+import { toast } from 'sonner'
 
 function Register() {
   const [showPassword, setShowPassword] = useState(false)
@@ -36,13 +37,13 @@ function Register() {
       if (!response.ok) {
         throw new Error(message || 'Registration failed')
       }
-
-      alert('Account created successfully! Please login.')
+toast.success('Account created successfully! Please login.')
+     
       navigate('/')
 
     } catch (error) {
       console.error('Registration error:', error)
-      alert(error.message || 'Unable to connect to server')
+     toast.error(error.message || 'Unable to connect to server')
     }
   }
 

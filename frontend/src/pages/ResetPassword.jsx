@@ -3,6 +3,7 @@ import React, { useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import './Login.css'
 import API_BASE_URL from '../api'
+import { toast } from 'sonner'
 
 function ResetPassword() {
 
@@ -57,7 +58,7 @@ function ResetPassword() {
         throw new Error(data.message || 'Password reset failed.')
       }
 
-      alert('Password reset successfully! Please login.')
+     toast.success('Password reset successfully! Please login.')
       navigate('/')
 
     } catch (error) {

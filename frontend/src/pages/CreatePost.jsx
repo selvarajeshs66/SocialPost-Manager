@@ -3,6 +3,7 @@ import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 import './CreatePost.css'
 import API_BASE_URL from '../api'
+import { toast } from 'sonner'
 
 function CreatePost() {
 
